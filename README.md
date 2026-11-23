@@ -119,12 +119,13 @@ faster only if that is you.
 
 ## Measurements
 
-Hearts of Iron IV 1.19.5, 1939 scenario, speed 5. PC: Intel Core i5-13420H, 16 GB DDR5-5200.
-Numbers from ETW CPU traces (`dev\hoi4_trace.cmd`, 15 s each) and the in-game FPS counter.
+Hearts of Iron IV 1.19.5: 1939 scenario at speed 5, and a late-game save in 1957 at speed 4. PC: Intel Core i5-13420H, 16 GB DDR5-5200.
+Numbers from ETW CPU traces (`dev\hoi4_trace.cmd`, 15 s each, 1939 scenario only) and the in-game FPS counter.
 
 | What | Without boost | With boost | Source |
 |---|---|---|---|
-| FPS at speed 5 | ~30 | ~70 | in-game FPS counter |
+| FPS, 1939 start, speed 5 | ~30 | ~70 | in-game FPS counter |
+| Average FPS, 1957 late game, speed 4 | ~15 | ~50 | in-game FPS counter |
 | A typical frame arrives after | 31 ms (~32 FPS) | 15.7 ms (~64 FPS) | traces, multiplayer with the boost version without adaptive FPS |
 | The slowest frames (every tenth) arrive after | — | 76 ms or more | same: these are the stutters when the game spends long on a game hour and cannot draw a frame |
 | Time per frame (main thread) | ~9 ms | ~6 ms | traces; the drop comes from the game's graphics settings (trees, buildings, weather etc. off), not the boost |
